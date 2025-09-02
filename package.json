@@ -1,0 +1,27 @@
+{
+  "name": "nodejs-desafio-02",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx watch src/server.ts",
+    "knex": "knex migrate:make",
+    "migrate": "knex migrate:latest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "dotenv": "^17.2.1",
+    "fastify": "^5.5.0",
+    "knex": "^3.1.0",
+    "zod": "^4.0.17"
+  },
+  "devDependencies": {
+    "sqlite3": "^5.1.7",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.2"
+  }
+}
